@@ -21,30 +21,29 @@
 
 ## 🛠️ Technologies & Tools
 
-**Programming Languages**
+### Programming Languages
 
-- Java
-- Python
-- JavaScript
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
 
-**Development & Frameworks**
+### Frameworks & Libraries
 
-- Spring Boot
-- Flask
-- HTML & CSS
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,flask,html,css" />
+</p>
 
-**Tools**
+### Tools & Platforms
 
-- Git & GitHub
-- VS Code
-- Eclipse
-- PyCharm
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,pycharm" />
+</p>
 
-**Areas of Interest**
+### Areas of Interest
 
 - Backend Development
-- Machine Learning
 - Artificial Intelligence
+- Machine Learning
 - Software Engineering
 
 ---
