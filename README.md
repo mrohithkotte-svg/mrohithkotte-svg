@@ -73,3 +73,25 @@
 <p align="center">
   <i>Building my skills, one project at a time. 🚀</i>
 </p>
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mrohithkotte-svg&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrohithkotte-svg&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mrohithkotte-svg&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for visiting my profile! Let's build something amazing together. 🚀</i>
+</p>
